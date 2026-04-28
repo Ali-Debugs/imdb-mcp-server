@@ -1,0 +1,5 @@
+imdb.db
+*.csv
+__pycache__/
+*.pyc
+.env

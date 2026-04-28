@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "imdb": {
+      "command": "python",
+      "args": ["/Users/ali/Projects/Ali/imdb-mcp-server/server.py"]
+    }
+  }
+}
